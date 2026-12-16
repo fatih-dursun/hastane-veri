@@ -1,0 +1,450 @@
+{
+  "ay": "2026-12",
+  "gunler": [
+    {
+      "tarih": "2026-12-01",
+      "gun": "Salı",
+      "kahvalti": [
+        "Meyve suyu",
+        "Yumurta",
+        "Fındık ezmesi",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Etli güveç",
+        "Bulgur pilavı",
+        "Yoğurtlu mor lahana"
+      ]
+    },
+    {
+      "tarih": "2026-12-02",
+      "gun": "Çarşamba",
+      "kahvalti": [
+        "Çay",
+        "Beyaz peynir",
+        "Bal - Tereyağı",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Patates oturtma",
+        "Toyga çorba",
+        "Revani"
+      ]
+    },
+    {
+      "tarih": "2026-12-03",
+      "gun": "Perşembe",
+      "kahvalti": [
+        "Süt",
+        "Krem peynir",
+        "Helva",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Sulu köfte",
+        "Peynirli börek",
+        "Ayran"
+      ]
+    },
+    {
+      "tarih": "2026-12-04",
+      "gun": "Cuma",
+      "kahvalti": [
+        "Meyve suyu",
+        "Eritme peynir",
+        "Tahin pekmez",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Tavuk sarma + Bulgur pilavı",
+        "Sebze çorba",
+        "Muz"
+      ]
+    },
+    {
+      "tarih": "2026-12-05",
+      "gun": "Cumartesi",
+      "kahvalti": [
+        "Çay",
+        "Yumurta",
+        "Reçel",
+        "Tereyağ",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Püreli hasanpaşa köfte",
+        "Peynirli makarna",
+        "Etimek tatlısı"
+      ]
+    },
+    {
+      "tarih": "2026-12-06",
+      "gun": "Pazar",
+      "kahvalti": [
+        "Süt",
+        "Beyaz peynir",
+        "Fındık ezmesi",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Tas kebabı",
+        "Gökçesu pilavı",
+        "Lahana salatası"
+      ]
+    },
+    {
+      "tarih": "2026-12-07",
+      "gun": "Pazartesi",
+      "kahvalti": [
+        "Meyve suyu",
+        "Krem peynir",
+        "Bal",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Borani",
+        "Bulgur pilavı",
+        "Meyve"
+      ]
+    },
+    {
+      "tarih": "2026-12-08",
+      "gun": "Salı",
+      "kahvalti": [
+        "Çay",
+        "Yumurta",
+        "Helva",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Mantı",
+        "Zeytinyağlı barbunya",
+        "Çikolatalı ıslak kek"
+      ]
+    },
+    {
+      "tarih": "2026-12-09",
+      "gun": "Çarşamba",
+      "kahvalti": [
+        "Süt",
+        "Beyaz peynir",
+        "Fındık ezmesi",
+        "Tereyağ",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Pilav üstü tavuk döner",
+        "Mercimek çorba",
+        "Ayran"
+      ]
+    },
+    {
+      "tarih": "2026-12-10",
+      "gun": "Perşembe",
+      "kahvalti": [
+        "Çay",
+        "Eritme peynir",
+        "Reçel",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "İnegöl köfte + Patates kroket",
+        "Hanımağa çorba",
+        "Haydari"
+      ]
+    },
+    {
+      "tarih": "2026-12-11",
+      "gun": "Cuma",
+      "kahvalti": [
+        "Meyve suyu",
+        "Krem peynir",
+        "Tahin pekmez",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "İç pilav",
+        "Kış kızartma + Yoğurt",
+        "Şekerpare"
+      ]
+    },
+    {
+      "tarih": "2026-12-12",
+      "gun": "Cumartesi",
+      "kahvalti": [
+        "Çay",
+        "Yumurta",
+        "Bal",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Tavuk kavurma + Bulgur pilavı",
+        "Tarhana çorba",
+        "Gavurdağı salata"
+      ]
+    },
+    {
+      "tarih": "2026-12-13",
+      "gun": "Pazar",
+      "kahvalti": [
+        "Çay",
+        "Beyaz peynir",
+        "Fındık ezmesi",
+        "Tereyağ",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Kıymalı ıspanak + Yoğurt",
+        "Patatesli milföy böreği",
+        "Karışık komposto"
+      ]
+    },
+    {
+      "tarih": "2026-12-14",
+      "gun": "Pazartesi",
+      "kahvalti": [
+        "Süt",
+        "Krem peynir",
+        "Helva",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Çiftlik köfte",
+        "Yoğurtlu boncuk makarna",
+        "Meyve"
+      ]
+    },
+    {
+      "tarih": "2026-12-17",
+      "gun": "Perşembe",
+      "kahvalti": [
+        "Çay",
+        "Krem peynir",
+        "Tereyağ",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Etli kuru fasulye",
+        "Mısırlı pirinç pilavı",
+        "Havuç tarator"
+      ]
+    },
+    {
+      "tarih": "2026-12-18",
+      "gun": "Cuma",
+      "kahvalti": [
+        "Süt",
+        "Peynir",
+        "Reçel",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Tavuk pane + Pat.bez.",
+        "Tutmaç çorba",
+        "Kabak tatlısı"
+      ]
+    },
+    {
+      "tarih": "2026-12-19",
+      "gun": "Cumartesi",
+      "kahvalti": [
+        "Çay",
+        "Yumurta",
+        "Fındık ezmesi",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Bahçıvan kebap",
+        "Bulgur pilavı",
+        "Yoğurt"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "gun": "Pazar",
+      "kahvalti": [
+        "Meyve suyu",
+        "Beyaz peynir",
+        "Helva",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "İzmir köfte",
+        "Peynirli erişte",
+        "Supangle"
+      ]
+    },
+    {
+      "tarih": "2026-12-21",
+      "gun": "Pazartesi",
+      "kahvalti": [
+        "Krem peynir",
+        "Tahin pekmez",
+        "Tereyağ",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Terbiyeli et haşlama",
+        "Domatesli pirinç pilavı",
+        "Elmalı roka salatası"
+      ]
+    },
+    {
+      "tarih": "2026-12-22",
+      "gun": "Salı",
+      "kahvalti": [
+        "Çay",
+        "Yumurta",
+        "Bal",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Tavuklu şehriye çorba",
+        "Ispanaklı kıymalı börek",
+        "Tulumba"
+      ]
+    },
+    {
+      "tarih": "2026-12-23",
+      "gun": "Çarşamba",
+      "kahvalti": [
+        "Meyve suyu",
+        "Beyaz peynir",
+        "Reçel",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Kıbrıs köfte + Ranch sos",
+        "Alaca çorba",
+        "Salata"
+      ]
+    },
+    {
+      "tarih": "2026-12-24",
+      "gun": "Perşembe",
+      "kahvalti": [
+        "Süt",
+        "Peynir",
+        "Fındık ezmesi",
+        "Tereyağ",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Sebzeli tavuk biftek",
+        "Pesto soslu spagetti",
+        "Meyve"
+      ]
+    },
+    {
+      "tarih": "2026-12-25",
+      "gun": "Cuma",
+      "kahvalti": [
+        "Çay",
+        "Krem peynir",
+        "Reçel",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Etli türlü",
+        "Bulgur pilavı",
+        "Ayran"
+      ]
+    },
+    {
+      "tarih": "2026-12-26",
+      "gun": "Cumartesi",
+      "kahvalti": [
+        "Meyve suyu",
+        "Yumurta",
+        "Helva",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Tavuk kalçalı but",
+        "Kesme çorba",
+        "Mevsim salata"
+      ]
+    },
+    {
+      "tarih": "2026-12-27",
+      "gun": "Pazar",
+      "kahvalti": [
+        "Çay",
+        "Beyaz peynir",
+        "Tahin pekmez",
+        "Tereyağ",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Kıymalı bezelye",
+        "Şehriyeli pirinç pilavı",
+        "Yoğurt"
+      ]
+    },
+    {
+      "tarih": "2026-12-28",
+      "gun": "Pazartesi",
+      "kahvalti": [
+        "Çay",
+        "Krem peynir",
+        "Reçel",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Terbiyeli ekşili köfte",
+        "Kuskus",
+        "Pancar + Havuç + Nar salata"
+      ]
+    },
+    {
+      "tarih": "2026-12-29",
+      "gun": "Salı",
+      "kahvalti": [
+        "Meyve suyu",
+        "Yumurta",
+        "Fındık ezmesi",
+        "Yeşil zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Tavuk tantuni",
+        "Yayla çorba",
+        "Meyve"
+      ]
+    },
+    {
+      "tarih": "2026-12-30",
+      "gun": "Çarşamba",
+      "kahvalti": [
+        "Çay",
+        "Beyaz peynir",
+        "Bal - Tereyağ",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Pilav üstü et döner",
+        "Şehriye çorba",
+        "Ayran"
+      ]
+    }
+  ]
+}
