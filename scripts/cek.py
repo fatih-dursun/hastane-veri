@@ -171,7 +171,12 @@ def isle_yemek():
 # Yalnızca aksiyon adı bu önekle başlayan kayıtlar alınır
 # (örn. "Muayene (Uzm.Dr. ...)"). Diğerlerini (Poliklinik Değişikliği,
 # Hafta Sonu Tatili ...) da almak için listeye ekleyin ya da listeyi boşaltın.
-DOKTOR_AKSIYON_ONEKLERI = ("Muayene", "Sonuç/Kontrol Muayene")
+DOKTOR_AKSIYON_ONEKLERI = ("Muayene",)
+
+# Yalnızca bu pencere içindeki günler yayınlanır: dünden başlayıp bugünden itibaren N gün sonrasına kadar.
+# Geçmiş günler ve uzak gelecek, uygulamayı gereksiz büyütür ve onayı zorlaştırır.
+DOKTOR_GUN_ONCE = 1
+DOKTOR_GUN_SONRA = 30
 
 # Portaldaki kişisel/dahili alanlar (personelId, cetvelId ...) bilerek alınmaz.
 _TARIH = re.compile(r"^(\d{2})\.(\d{2})\.(\d{4}) (\d{2}):(\d{2})")
@@ -217,6 +222,12 @@ def calisma_temizle(x):
     }
 
 
+def tr_bugun():
+    from datetime import datetime, timedelta, timezone
+
+    return datetime.now(timezone(timedelta(hours=3))).date()
+
+
 def isle_doktor():
     url = os.environ.get("DOKTOR_CALISMA_URL", "").strip()
     if not url:
@@ -231,6 +242,12 @@ def isle_doktor():
         if str(x.get("aksiyonAciklama", "")).strip().startswith(DOKTOR_AKSIYON_ONEKLERI)
     ]
     temiz = [calisma_temizle(x) for x in secilen]
+    from datetime import timedelta
+
+    bugun = tr_bugun()
+    ilk = (bugun - timedelta(days=DOKTOR_GUN_ONCE)).isoformat()
+    son = (bugun + timedelta(days=DOKTOR_GUN_SONRA)).isoformat()
+    temiz = [t for t in temiz if ilk <= t["tarih"] <= son]
     temiz = [dict(t) for t in {tuple(sorted(t.items())) for t in temiz}]  # tekrarları at
     temiz.sort(key=lambda t: (t["tarih"], t["brans"], t["doktor"], t["servis"], t["bas"]))
 
@@ -244,8 +261,10 @@ def isle_doktor():
     # Takvim penceresi kayabilir (geçmiş günler düşer); bu yüzden boşalmayı denetle.
     if eski_sayi and not temiz:
         raise Hata("doktorlar: süzme sonrası kayıt kalmadı. İnceleme gerekir.")
-    yaz(dosya, temiz)
-    print(f"doktorlar: {len(temiz)} kayıt yazıldı ({len(satirlar)} kayıttan süzüldü; önceki: {eski_sayi}).")
+    # Her kayıt tek satırda: dosya küçülür, GitHub'da farkı gözle denetlemek kolaylaşır.
+    govde = ",\n".join("  " + json.dumps(k, ensure_ascii=False, separators=(", ", ": ")) for k in temiz)
+    dosya.write_text("[\n" + govde + "\n]\n" if temiz else "[]\n", encoding="utf-8")
+    print(f"doktorlar: {len(temiz)} kayıt yazıldı ({len(satirlar)} kayıttan süzüldü, {ilk} ile {son} arası; önceki: {eski_sayi}).")
 
 
 # ---------- Instagram gönderileri (haber olarak) ----------
