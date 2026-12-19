@@ -1,6 +1,7 @@
 name: Yayınla
 
-# Yalnızca ana dala onaylı bir değişiklik girdiğinde çalışır.
+# Ana dala bir değişiklik girdiğinde çalışır. Önce dosyalar denetlenir;
+# denetim başarısız olursa site güncellenmez, önceki hâli yayında kalır.
 on:
   push:
     branches: [main]
@@ -23,6 +24,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dosyaları denetle
+        run: python scripts/dogrula.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
