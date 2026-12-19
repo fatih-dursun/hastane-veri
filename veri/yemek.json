@@ -24,7 +24,6 @@
         "Çay",
         "Beyaz peynir",
         "Bal - Tereyağı",
-        "Yeşil zeytin",
         "Meyve"
       ],
       "ogleAksam": [
@@ -117,8 +116,7 @@
       "tarih": "2026-12-08",
       "gun": "Salı",
       "kahvalti": [
-        "Çay",
-        "Yumurta",
+        "Çay - Yumurta",
         "Helva",
         "Siyah zeytin",
         "Meyve"
@@ -197,9 +195,7 @@
       "tarih": "2026-12-13",
       "gun": "Pazar",
       "kahvalti": [
-        "Çay",
-        "Beyaz peynir",
-        "Fındık ezmesi",
+        "Çay - Beyaz peynir - Fındık ezmesi",
         "Tereyağ",
         "Meyve"
       ],
@@ -213,16 +209,46 @@
       "tarih": "2026-12-14",
       "gun": "Pazartesi",
       "kahvalti": [
-        "Süt",
-        "Krem peynir",
+        "Süt - Krem peynir",
         "Helva",
         "Siyah zeytin",
         "Meyve"
       ],
       "ogleAksam": [
         "Çiftlik köfte",
-        "Yoğurtlu boncuk makarna",
+        "Yoğurtlu boncuk makarna"
+      ]
+    },
+    {
+      "tarih": "2026-12-15",
+      "gun": "Salı",
+      "kahvalti": [
+        "Meyve suyu",
+        "Yumurta",
+        "Reçel",
+        "Yeşil zeytin",
         "Meyve"
+      ],
+      "ogleAksam": [
+        "Terbiyeli tavuk haşlama",
+        "Mercimekli bulgur pilavı",
+        "Lahana salatası"
+      ]
+    },
+    {
+      "tarih": "2026-12-16",
+      "gun": "Çarşamba",
+      "kahvalti": [
+        "Çay",
+        "Beyaz peynir",
+        "Tahin pekmez",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Adana kebap + Soğan salatası",
+        "Ezogelin çorba",
+        "Ayran"
       ]
     },
     {
@@ -231,6 +257,7 @@
       "kahvalti": [
         "Çay",
         "Krem peynir",
+        "Bal",
         "Tereyağ",
         "Meyve"
       ],
@@ -244,8 +271,7 @@
       "tarih": "2026-12-18",
       "gun": "Cuma",
       "kahvalti": [
-        "Süt",
-        "Peynir",
+        "Süt - Peynir",
         "Reçel",
         "Yeşil zeytin",
         "Meyve"
@@ -292,6 +318,7 @@
       "tarih": "2026-12-21",
       "gun": "Pazartesi",
       "kahvalti": [
+        "Çay",
         "Krem peynir",
         "Tahin pekmez",
         "Tereyağ",
@@ -339,10 +366,9 @@
       "tarih": "2026-12-24",
       "gun": "Perşembe",
       "kahvalti": [
-        "Süt",
-        "Peynir",
+        "Süt - Peynir",
         "Fındık ezmesi",
-        "Tereyağ",
+        "Siyah zeytin",
         "Meyve"
       ],
       "ogleAksam": [
@@ -444,6 +470,22 @@
         "Pilav üstü et döner",
         "Şehriye çorba",
         "Ayran"
+      ]
+    },
+    {
+      "tarih": "2026-12-31",
+      "gun": "Perşembe",
+      "kahvalti": [
+        "Süt",
+        "Krem peynir",
+        "Helva",
+        "Siyah zeytin",
+        "Meyve"
+      ],
+      "ogleAksam": [
+        "Etli nohut",
+        "Bulgur pilavı",
+        "Turşu"
       ]
     }
   ]
