@@ -1,4 +1,6 @@
 {
   "sutun": "otomatik",
-  "yemekKartiGoster": true
+  "yemekKartiGoster": true,
+  "haberler": "uygulama",
+  "haberAdresi": "https://sivasnumunedh.saglik.gov.tr/TR-50889/haberler.html"
 }
